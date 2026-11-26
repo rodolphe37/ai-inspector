@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.5.0] - 2026-11-26
+
+### Added
+- Audience measurement with MyAnalyticsPro (the author's own tool), only after
+  the visitor accepts its banner: page visits only, never files, text or
+  results. Described on the Security page, with a "Change my choice" button.
+
+### Changed
+- Privacy wording (Security page, landing page, READMEs, architecture notes)
+  now says "no tracking of your content" instead of "no tracking".
+
 ## [1.4.1] - 2026-11-03
 
 ### Changed
@@ -187,6 +198,7 @@ First open-source release.
 - Renamed the project from "IA Inspector" to **AI Inspector** (English product name).
 - The em dash character is banned from code, UI copy and docs (checked in CI).
 
+[1.5.0]: https://github.com/rodolphe37/ai-inspector/compare/v1.4.1...v1.5.0
 [1.4.1]: https://github.com/rodolphe37/ai-inspector/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/rodolphe37/ai-inspector/compare/v1.3.4...v1.4.0
 [1.3.4]: https://github.com/rodolphe37/ai-inspector/compare/v1.3.3...v1.3.4

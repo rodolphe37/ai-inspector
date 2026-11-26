@@ -119,12 +119,12 @@ export const landing: typeof en = {
   privacy: {
     badge: 'La confidentialité d’abord',
     title: 'Votre contenu doit rester le vôtre.',
-    body: 'AI Inspector analyse tout dans votre navigateur. Aucun contenu n’est envoyé à un serveur. Aucun LLM n’intervient. Pas de compte, pas de pistage, pas d’entraînement sur vos données.',
+    body: 'AI Inspector analyse tout dans votre navigateur. Aucun contenu n’est envoyé à un serveur. Aucun LLM n’intervient. Pas de compte, pas de pistage de vos contenus, pas d’entraînement sur vos données.',
     items: [
       'Analyse 100 % dans votre navigateur',
       'Aucun LLM impliqué',
       'Aucun entraînement sur les données des utilisateurs',
-      'Ni compte ni pistage',
+      'Ni compte ni pistage de vos contenus',
       'L’historique reste sur votre appareil',
       'Open source, vérifiable de bout en bout',
     ],

@@ -7,7 +7,7 @@ export const security: typeof enSecurity = {
     privacy: {
       title: 'La confidentialité d’abord',
       description:
-        'Votre contenu doit rester le vôtre. L’analyse s’exécute dans votre navigateur et le contenu n’est jamais envoyé. Il n’y a pas de compte : rien vous concernant n’est stocké sur un serveur.',
+        'Votre contenu doit rester le vôtre. L’analyse s’exécute dans votre navigateur et le contenu n’est jamais envoyé. Il n’y a pas de compte : rien vous concernant n’est stocké sur un serveur, hormis des statistiques de visite si vous les acceptez (voir plus bas).',
     },
     noLlm: {
       title: 'Sans LLM',
@@ -25,7 +25,7 @@ export const security: typeof enSecurity = {
         'Le moteur d’analyse et le catalogue des méthodes de détection connues sont intégrés à l’application et tournent entièrement dans le navigateur. Il n’y a aucun serveur applicatif.',
     },
     noServerData: {
-      title: 'Aucune donnée utilisateur ailleurs que sur votre appareil',
+      title: 'Ni contenu ni résultat ailleurs que sur votre appareil',
       description:
         'L’historique et les réglages restent dans votre navigateur (IndexedDB) et peuvent être effacés à tout moment. Le code est open source : vous pouvez le vérifier.',
     },
@@ -49,11 +49,16 @@ export const security: typeof enSecurity = {
       'Le contenu est analysé localement ; il n’est jamais envoyé à un serveur',
       'Aucun grand modèle de langage ; la détection est déterministe et inspectable',
       'Aucun contenu n’est utilisé pour entraîner ou améliorer un modèle',
-      'Aucun pistage des contenus ni des résultats',
+      'Aucun pistage des contenus ni des résultats ; les visites ne sont comptées que si vous l’acceptez',
       'Toutes les méthodes de détection sont documentées et transparentes',
       'Ni compte ni historique côté serveur : vos données restent sur votre appareil',
       'Open source : chaque ligne du pipeline peut être auditée',
     ],
+  },
+  audience: {
+    title: 'Mesure d’audience',
+    body: 'Pour savoir combien de personnes visitent ce site et quelles pages leur sont utiles, nous comptons les visites avec MyAnalyticsPro, un outil de mesure développé par l’auteur d’AI Inspector, seulement si vous l’acceptez dans la bannière affichée à votre première visite. Tant que vous n’avez pas cliqué « Accepter », rien n’est envoyé ; si vous refusez, rien ne l’est jamais. Seules les visites sont mesurées : l’adresse de la page (sans ce qui suit le « ? ») et le temps passé dessus, la page ou le site d’où vous venez, le type d’appareil et de navigateur, le pays et la ville déduits de votre adresse IP (l’adresse elle-même n’est pas enregistrée avec la visite). Jamais vos fichiers, vos textes ni vos résultats. Sur votre appareil, un cookie analytics_consent retient votre choix pendant 13 mois, et un identifiant de visite (_ap_sid) est effacé dès que vous fermez l’onglet. Le script est servi par Netlify, et les mesures sont reçues par le serveur de MyAnalyticsPro, hébergé par Render à Francfort (Allemagne, Union européenne). Elles ne servent qu’à des statistiques d’ensemble, et ne sont ni vendues ni partagées.',
+    reset: 'Changer mon choix',
   },
   cta: 'Commencer l’inspection',
 };
@@ -76,7 +81,7 @@ export const about: typeof enAbout = {
     privacy: {
       title: 'Confidentialité',
       description:
-        'Local par conception. Votre contenu reste le vôtre. Pas de LLM, pas d’entraînement, pas de pistage.',
+        'Local par conception. Votre contenu reste le vôtre. Pas de LLM, pas d’entraînement, pas de pistage de vos contenus.',
     },
     precision: {
       title: 'Précision',

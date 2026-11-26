@@ -122,6 +122,19 @@ export default function Security() {
           </ul>
         </div>
 
+        {/* Audience measurement: the button is handled by public/mesure-audience.js (forgets the choice and reloads). */}
+        <div className="surface p-6 mb-12">
+          <h2 className="text-lg font-semibold mb-4">{t('security.audience.title')}</h2>
+          <p className="text-sm text-muted">{t('security.audience.body')}</p>
+          <button
+            type="button"
+            data-audience-reset
+            className="mt-4 inline-flex items-center px-4 py-2 rounded-lg border border-border text-sm font-medium hover:border-border-hover transition-colors"
+          >
+            {t('security.audience.reset')}
+          </button>
+        </div>
+
         <div className="text-center">
           <Link
             to="/app/analyze"

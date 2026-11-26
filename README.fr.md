@@ -131,9 +131,12 @@ la liste des signaux qui y ont contribué.
 
 - **Tout s'exécute dans le navigateur.** Les fichiers et textes ne sont jamais envoyés ;
   le catalogue des méthodes de détection est intégré à l'application.
-- **Ni serveur, ni compte, ni pistage.** AI Inspector est un site statique. L'historique
+- **Ni serveur, ni compte, ni pistage des contenus.** AI Inspector est un site statique. L'historique
   et les réglages sont stockés dans IndexedDB, sur votre appareil, et s'effacent depuis
   les Réglages.
+- **Visites comptées seulement avec accord.** Le site public compte les visites avec
+  MyAnalyticsPro, l'outil de l'auteur, seulement après « Accepter » dans sa bannière
+  (`frontend/public/mesure-audience.js`). Il ne voit jamais les fichiers, textes ni résultats.
 
 ## Démarrage rapide
 

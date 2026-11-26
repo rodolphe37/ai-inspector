@@ -5,7 +5,7 @@ export const security = {
     privacy: {
       title: 'Privacy first',
       description:
-        'Your content should remain yours. Analysis runs in your browser and content is never uploaded. There are no accounts: nothing about you is stored on a server.',
+        'Your content should remain yours. Analysis runs in your browser and content is never uploaded. There are no accounts: nothing about you is stored on a server, apart from visit statistics if you accept them (see below).',
     },
     noLlm: {
       title: 'No LLM',
@@ -23,7 +23,7 @@ export const security = {
         'The analysis engine and the catalogue of known detection methods ship with the app and run entirely in the browser. There is no application server.',
     },
     noServerData: {
-      title: 'No user data anywhere but your device',
+      title: 'No content or results anywhere but your device',
       description:
         'History and settings live in your browser (IndexedDB) and can be wiped at any time. The code is open source, so you can verify it.',
     },
@@ -47,11 +47,16 @@ export const security = {
       'Content is analysed locally; it is never sent to a server for inspection',
       'No large language model is used; detection is deterministic and inspectable',
       'No content is used for training or model improvement',
-      'No tracking of content or analysis results',
+      'No tracking of content or analysis results; visits are counted only if you accept it',
       'All detection methods are documented and transparent',
       'No accounts and no server-side history: your data stays on your device',
       'Open source: every line of the pipeline can be audited',
     ],
+  },
+  audience: {
+    title: 'Audience measurement',
+    body: 'To know how many people visit this site and which pages are useful to them, we count visits with MyAnalyticsPro, a measurement tool built by the author of AI Inspector, only if you accept it in the banner shown on your first visit. Until you click "Accept", nothing is sent; if you refuse, nothing ever is. Only page visits are measured: the page address (without anything after "?") and time spent on it, the page or site you came from, device and browser type, and the country and city derived from your IP address (the address itself is not stored with the visit). Never your files, your text or your results. On your device, an analytics_consent cookie remembers your choice for 13 months, and a visit identifier (_ap_sid) is deleted when you close the tab. The script is served by Netlify, and measurements are received by the MyAnalyticsPro server, hosted by Render in Frankfurt (Germany, European Union). They are only used for aggregate statistics and are never sold or shared.',
+    reset: 'Change my choice',
   },
   cta: 'Start inspecting',
 };
@@ -72,7 +77,7 @@ export const about = {
     },
     privacy: {
       title: 'Privacy',
-      description: 'Local-first by design. Your content stays yours. No LLM, no training, no tracking.',
+      description: 'Local-first by design. Your content stays yours. No LLM, no training, no tracking of your content.',
     },
     precision: {
       title: 'Precision',

@@ -130,8 +130,11 @@ the list of contributing signals.
 
 - **Everything runs in the browser.** Files and text are never uploaded; the
   catalogue of detection methods ships with the app.
-- **No server, no accounts, no tracking.** AI Inspector is a static site. History
+- **No server, no accounts, no content tracking.** AI Inspector is a static site. History
   and settings live in IndexedDB on your device and can be wiped from Settings.
+- **Visit counting only with consent.** The public site counts page visits with the
+  author's MyAnalyticsPro tool, only after the visitor accepts its banner
+  (`frontend/public/mesure-audience.js`). It never sees files, text or results.
 
 ## Quick start
 

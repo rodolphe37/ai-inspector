@@ -117,12 +117,12 @@ export const landing = {
   privacy: {
     badge: 'Privacy first',
     title: 'Your content should remain yours.',
-    body: 'AI Inspector analyses everything in your browser. No content is sent to a server. No LLM is involved. No account, no tracking, no training on your data.',
+    body: 'AI Inspector analyses everything in your browser. No content is sent to a server. No LLM is involved. No account, no tracking of your content, no training on your data.',
     items: [
       'Analysis runs 100% in your browser',
       'No LLM involved',
       'No training on user data',
-      'No account and no tracking',
+      'No account, no tracking of your content',
       'History stays on your device',
       'Open source, auditable end to end',
     ],

@@ -8,7 +8,9 @@ check (Unicode, metadata, C2PA, image forensics, stylometry, statistics,
 fingerprint matching) and every cleaning runs in the browser in
 `frontend/src/engine`, and the
 catalogue of known detection methods ships with the app (`frontend/src/data`).
-Nothing about the user or their content ever leaves the device.
+The user's content and results never leave the device. The public site only counts
+page visits, and only after the visitor accepts the MyAnalyticsPro banner
+(`frontend/public/mesure-audience.js`).
 
 ```mermaid
 flowchart TB
