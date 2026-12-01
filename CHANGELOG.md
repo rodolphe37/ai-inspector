@@ -4,6 +4,14 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.5.1] - 2026-12-01
+
+### Changed
+- Dependencies updated: i18next 27 and react-i18next 18 (new major
+  versions), Framer Motion 14.14, pdf.js 6.5, Recharts 3.11, Zustand 5.1,
+  Lucide, React Router, Vite 8.4, Tailwind CSS 4.3.5, ESLint and
+  typescript-eslint.
+
 ## [1.5.0] - 2026-11-26
 
 ### Added
@@ -198,6 +206,7 @@ First open-source release.
 - Renamed the project from "IA Inspector" to **AI Inspector** (English product name).
 - The em dash character is banned from code, UI copy and docs (checked in CI).
 
+[1.5.1]: https://github.com/rodolphe37/ai-inspector/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/rodolphe37/ai-inspector/compare/v1.4.1...v1.5.0
 [1.4.1]: https://github.com/rodolphe37/ai-inspector/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/rodolphe37/ai-inspector/compare/v1.3.4...v1.4.0
